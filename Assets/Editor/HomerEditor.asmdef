@@ -1,0 +1,26 @@
+{
+    "name": "HomerEditor",
+    "rootNamespace": "",
+    "references": [
+        "Unity.AI.Navigation",
+        "UnityEngine.UI",
+        "HomerScripts"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.ai.navigation",
+            "expression": "",
+            "define": "UNITY_AI_NAVIGATION"
+        }
+    ],
+    "noEngineReferences": false
+}
